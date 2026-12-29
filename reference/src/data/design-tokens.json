@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "schema": "lingfeng.design-tokens.v1",
+    "generatedBy": "scripts/generate-inputs.mjs",
+    "generatedAt": "2026-12-28",
+    "license": "CC-BY-4.0",
+    "fictional": true
+  },
+  "brand": "岭风学堂",
+  "colors": {
+    "primary": "#0B5D4B",
+    "primaryStrong": "#084438",
+    "accent": "#B45309",
+    "accentSoft": "#FFF3E0",
+    "ink": "#14201C",
+    "muted": "#4A5A54",
+    "canvas": "#F4F7F5",
+    "surface": "#FFFFFF",
+    "border": "#C9D6D1",
+    "danger": "#B3261E",
+    "dangerSoft": "#FDECEA",
+    "success": "#1B6B3A",
+    "successSoft": "#E7F4EC",
+    "focus": "#1D4ED8",
+    "onPrimary": "#FFFFFF",
+    "badge": "#0B5D4B",
+    "badgeSoft": "#E4F1EC"
+  },
+  "typography": {
+    "fontFamily": "\"Microsoft YaHei\", \"PingFang SC\", \"Noto Sans SC\", system-ui, sans-serif",
+    "sizes": {
+      "caption": "12px",
+      "small": "14px",
+      "body": "16px",
+      "lead": "18px",
+      "h3": "24px",
+      "h2": "32px",
+      "h1": "40px",
+      "display": "48px"
+    },
+    "lineHeights": {
+      "tight": 1.2,
+      "normal": 1.5,
+      "relaxed": 1.6,
+      "display": 1.15
+    },
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    }
+  },
+  "spacing": {
+    "base": 8,
+    "scale": [
+      8,
+      16,
+      24,
+      32,
+      48,
+      64
+    ]
+  },
+  "radius": {
+    "sm": "4px",
+    "md": "8px",
+    "lg": "16px",
+    "pill": "999px"
+  },
+  "focusRing": {
+    "width": "3px",
+    "offset": "2px",
+    "color": "#1D4ED8",
+    "style": "solid"
+  },
+  "breakpoints": {
+    "mobile": 375,
+    "tablet": 768,
+    "desktop": 1440
+  },
+  "grid": {
+    "mobile": {
+      "columns": 4,
+      "margin": 16,
+      "gutter": 16
+    },
+    "desktop": {
+      "columns": 12,
+      "margin": 48,
+      "gutter": 24,
+      "maxWidth": 1200
+    }
+  },
+  "motion": {
+    "durationFast": "120ms",
+    "durationBase": "200ms",
+    "easing": "cubic-bezier(0.2, 0, 0, 1)",
+    "reducedMotion": "跟随系统 prefers-reduced-motion：动画与过渡降为接近 0，滚动不设平滑。"
+  }
+}

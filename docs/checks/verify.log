@@ -1,0 +1,71 @@
+# npm run verify 最终实测日志（干净安装后复跑；脱敏：npm 前置告警、本机绝对路径与 React Router future-flag 提示行已移除；所有验证段、用例数、EXIT 码与结果行保持原样）
+> lingfeng-course-detail-reference@1.0.0 verify
+> node scripts/verify.mjs
+
+==> [verify 1/6] typecheck (tsc --noEmit)
+<== [verify 1/6] typecheck (tsc --noEmit) EXIT=0
+
+==> [verify 2/6] build (vite build)
+vite v5.4.21 building for production...
+transforming...
+✓ 60 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.60 kB │ gzip:  0.47 kB
+dist/assets/index-Dgn5ee0a.css   21.31 kB │ gzip:  3.77 kB
+dist/assets/index-CMRmShTK.js   249.79 kB │ gzip: 77.96 kB
+✓ built in 2.37s
+<== [verify 2/6] build (vite build) EXIT=0
+
+==> [verify 3/6] vitest (22 tests)
+
+ RUN  v2.1.9 <local-path>
+
+ ✓ src/lib/invoice.test.ts (2 tests) 10ms
+ ✓ src/lib/pricing.test.ts (4 tests) 10ms
+ ✓ src/lib/player.test.ts (3 tests) 16ms
+ ✓ src/lib/reviews.test.ts (3 tests) 27ms
+ ✓ src/lib/draft.test.ts (2 tests) 44ms
+
+ ✓ src/components/PreviewPlayer.test.tsx (3 tests) 643ms
+   ✓ PreviewPlayer 试看播放器 > 空格键与播放按钮切换播放/暂停，aria-pressed 与 URL 同步 376ms
+
+ ✓ src/routes/EnterprisePage.test.tsx (2 tests) 4044ms
+   ✓ EnterprisePage 团购报价与报名 > 报价器拒绝非档位人数并显示阶梯总价；发票错误聚焦首字段且停留在第 2 步 2604ms
+   ✓ EnterprisePage 团购报价与报名 > 草稿写入 localStorage 并在重新打开后恢复，提交生成 LF 编号且清除草稿 1438ms
+ ✓ src/App.test.tsx (3 tests) 5632ms
+   ✓ 路由、大纲与概览页 > 四个路由可直达且导航 aria-current 正确，大纲页呈现 6 模块 38 节 9 小时 40 分 1906ms
+   ✓ 评价页 > 非法参数回退默认，组合筛选写入 URL 并可恢复，空结果清除后回到 217 条 2241ms
+   ✓ FAQ 与咨询表单 > 常见问题 14 问可展开收起，咨询表单校验聚焦首错并成功受理 1482ms
+
+ Test Files  8 passed (8)
+      Tests  22 passed (22)
+   Start at  20:26:28
+   Duration  40.51s (transform 2.18s, setup 42.02s, collect 15.58s, tests 10.43s, environment 83.55s, prepare 5.43s)
+
+<== [verify 3/6] vitest (22 tests) EXIT=0
+
+==> [verify 4/6] budget (first-screen JS gzip <= 180 KiB)
+js /assets/index-CMRmShTK.js raw=272.6KiB gzip=75.8KiB
+css /assets/index-Dgn5ee0a.css raw=20.8KiB gzip=3.7KiB
+first-screen JS chunks=1 gzip=75.8KiB css gzip=3.7KiB
+first-screen JS gzip: 75.8 KiB (budget 180 KiB)
+budget OK
+<== [verify 4/6] budget (first-screen JS gzip <= 180 KiB) EXIT=0
+
+==> [verify 5/6] media (180s preview video spec)
+media probe: duration=180.000s codecs=video:h264,audio:aac
+media OK duration=180s size=1304074B (1273.5 KiB, limit 2048 KiB)
+<== [verify 5/6] media (180s preview video spec) EXIT=0
+
+==> [verify 6/6] preview smoke (4 routes + asset + video)
+smoke route / status=200 OK
+smoke route /outline status=200 OK
+smoke route /reviews status=200 OK
+smoke route /enterprise status=200 OK
+smoke asset /assets/index-CMRmShTK.js status=200 type=text/javascript OK
+smoke video status=206 type=video/mp4 OK
+preview 200 routes=4
+<== [verify 6/6] preview smoke (4 routes + asset + video) EXIT=0
+
+verify OK: tsc + build + 22 tests + budget + media + preview smoke (4 routes)

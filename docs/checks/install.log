@@ -1,0 +1,5 @@
+# 干净安装记录（npm ci）
+Node v22.22.2 / npm 11.12.1（Windows）
+npm ci EXIT=0
++ FullyQualifiedErrorId : NativeCommandError
+added 259 packages in 20s

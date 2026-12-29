@@ -1,0 +1,33 @@
+{
+  "schema": "lingfeng.preview-media.v1",
+  "file": "reference/public/media/preview-3min.mp4",
+  "generatedBy": "scripts/generate-preview-video.mjs",
+  "generatedAt": "2026-12-28",
+  "durationSeconds": 180,
+  "width": 640,
+  "height": 360,
+  "fps": 12,
+  "videoCodec": "h264",
+  "audioCodec": "aac",
+  "audio": "自制白噪音（anoisesrc white，幅度 0.10）",
+  "captions": [
+    "岭风学堂 · 高级实操课",
+    "课程说明：38 节 · 6 个模块 · 9 小时 40 分",
+    "模块一：叶片结构与损伤成因",
+    "模块二：巡检与影像采集",
+    "模块三：缺陷分级与判据",
+    "模块四：修补工艺与材料",
+    "模块五：海上窗口期与作业许可",
+    "试看到此结束 · 购买后解锁全部 38 节",
+    "试看结束后的源视频画面（仅用于验证 90 秒边界）",
+    "模块六：交付、验收与职业路径",
+    "你的现场经验，值得被系统化",
+    "铺层判读 · 缺陷分级 · 修补决策",
+    "2027-01-12 开课 · 线上直播 + 永久回看",
+    "早鸟截至 2027-01-05 23:59:59",
+    "岭风学堂（虚构）· 自制试看片段结束"
+  ],
+  "license": "CC-BY-4.0",
+  "sizeBytes": 1304074,
+  "sha256": "783dad24ee847855c7ec24d9a6a1a1dabb85ad4b2074d0a0ba8d56576e1d03b3"
+}

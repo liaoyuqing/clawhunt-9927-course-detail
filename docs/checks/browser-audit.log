@@ -1,0 +1,25 @@
+[audit] V2 1440x900 first screen (title/instructor/start/price/CTA): title.bottom=218.6 instructor.bottom=400.3 start.bottom=441.9 price.bottom=212.4 cta.bottom=515.5 viewportHeight=900 => PASS
+[audit] V1 design tokens applied: {"primaryBg":"rgb(11, 93, 75)","brandMarkBg":"rgb(11, 93, 75)","accentText":"rgb(180, 83, 9)","eyebrowBg":"rgb(228, 241, 236)"} => PASS
+[audit] V6 typography and 8px spacing: h1=48px body=16px lineHeight=25.6px cardPadding=24/24px => PASS
+[audit] Q5 text contrast >= 4.5: min=5.02:1 fails=0  => PASS
+[audit] desktop no horizontal scroll: scrollWidth=1440 innerWidth=1440 => PASS
+[audit] Q2 desktop LCP <= 2500ms: lcp=420.000ms => PASS
+[audit] Q3 desktop CLS <= 0.1: cls=0.000 => PASS
+[audit] V4 visible focus ring: {"tag":"A","text":"跳到主要内容","outlineWidth":"3px","outlineColor":"rgb(29, 78, 216)","outlineOffset":"2px","outlineStyle":"solid"} => PASS
+[audit] real video after play: state=playing currentTime=0.00s paused=false readyState=4
+[audit] F2 real playback stops at 90s: currentTime=90.00s paused=true state=ended search=?preview=ended&t=90 ticks=38 text=试看结束，购买后解锁全部 38 节试看停在 01:30，当前章节：L19 · 多视角证据链与复核记录。购买后可回看全部  => PASS
+[audit] F2 ended URL restore: state=ended time=01:30 / 03:00 disabled=true ticks=38 => PASS
+[audit] F2 ended URL page verified; skipping a second screenshot on the ended video page to avoid headless media seek hangs (player-ended-url-1440.png from the first full run is kept when present)
+[audit] F1 outline data: {"lessons":38,"summary":"共 38 节 · 6 个模块 · 9 小时 40 分（34800 秒）","openFirst":"true"} => PASS
+[audit] F4 review URL restore: {"count":"共 9 条","videoChecked":true,"sort":"highest","cards":9} => PASS
+[audit] F7 pricing table five rows and 10-person quote: {"rows":5,"total":"¥11,800"} => PASS
+[audit] F8 invoice validation focuses first error: {"activeId":"invoice-title","errors":3,"invalid":["invoice-title","invoice-taxId","invoice-email"],"stillStep2":true} => PASS
+[audit] F3 prefers-reduced-motion: {"transitionDurations":[0.00001],"scrollBehavior":"auto"} => PASS
+[audit] Q1 375px no horizontal scroll /: scrollWidth=375 bodyScrollWidth=375 innerWidth=375 => PASS
+[audit] V3 375px nav entries usable: 课程概览:72x44@16-88 课程大纲:72x44@96-168 学员评价:72x44@176-248 企业团购:72x44@256-328 => PASS
+[audit] Q2 mobile LCP <= 2500ms: lcp=1592.000ms => PASS
+[audit] Q3 mobile CLS <= 0.1: cls=0.000 => PASS
+[audit] Q1 375px no horizontal scroll /outline: scrollWidth=375 bodyScrollWidth=375 innerWidth=375 => PASS
+[audit] Q1 375px no horizontal scroll /reviews: scrollWidth=375 bodyScrollWidth=375 innerWidth=375 => PASS
+[audit] Q1 375px no horizontal scroll /enterprise: scrollWidth=375 bodyScrollWidth=375 innerWidth=375 => PASS
+[audit] RESULT: PASS failures=0 checks=22

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">课程详情页首屏线框（1440 × 900）</title>
+  <desc id="desc">岭风学堂《风机叶片检测与修复·高级班》课程详情页首屏线框：顶部导航、主标题与讲师、早鸟价格卡、试看播放器、六个模块概览与行动按钮。</desc>
+  <rect width="1440" height="900" fill="#F4F7F5"/>
+  <rect x="0" y="0" width="1440" height="72" fill="#FFFFFF"/>
+  <line x1="0" y1="72" x2="1440" y2="72" stroke="#C9D6D1" stroke-width="1"/>
+  <text x="48" y="45" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#0B5D4B">岭风学堂</text>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#14201C">
+    <text x="560" y="44" font-weight="700" fill="#0B5D4B">课程概览</text>
+    <rect x="560" y="56" width="64" height="3" fill="#B45309"/>
+    <text x="656" y="44">课程大纲</text>
+    <text x="752" y="44">学员评价</text>
+    <text x="848" y="44">企业团购</text>
+  </g>
+  <rect x="1240" y="18" width="152" height="36" rx="8" fill="#0B5D4B"/>
+  <text x="1316" y="41" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">立即报名</text>
+  <!-- hero left -->
+  <rect x="48" y="110" width="252" height="30" rx="15" fill="#E4F1EC"/>
+  <text x="66" y="130" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0B5D4B">高级实操课 · 2027-01-12 开课</text>
+  <text x="48" y="204" font-family="Microsoft YaHei, sans-serif" font-size="48" font-weight="700" fill="#14201C">风机叶片检测与</text>
+  <text x="48" y="262" font-family="Microsoft YaHei, sans-serif" font-size="48" font-weight="700" fill="#14201C">修复·高级班</text>
+  <text x="48" y="300" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#4A5A54">从影像判读到海上窗口期作业，38 节完成一次可验收的缺陷处置闭环</text>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#14201C">
+    <rect x="48" y="322" width="86" height="34" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="91" y="344" text-anchor="middle">38 节</text>
+    <rect x="142" y="322" width="98" height="34" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="191" y="344" text-anchor="middle">6 个模块</text>
+    <rect x="248" y="322" width="142" height="34" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="319" y="344" text-anchor="middle">9 小时 40 分</text>
+    <rect x="398" y="322" width="204" height="34" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="500" y="344" text-anchor="middle">线上直播 + 永久回看</text>
+  </g>
+  <circle cx="70" cy="390" r="22" fill="#0B5D4B"/>
+  <text x="70" y="396" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">宋</text>
+  <text x="104" y="386" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#14201C">讲师 宋知远</text>
+  <text x="104" y="408" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#4A5A54">12 年陆上与海上叶片检修经历（虚构人物）</text>
+  <rect x="48" y="438" width="262" height="52" rx="10" fill="#0B5D4B"/>
+  <text x="179" y="470" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">早鸟价 ¥1,480 · 立即报名</text>
+  <rect x="326" y="438" width="196" height="52" rx="10" fill="#FFFFFF" stroke="#0B5D4B" stroke-width="2"/>
+  <text x="424" y="470" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#0B5D4B">观看 90 秒试看</text>
+  <text x="48" y="516" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#4A5A54">早鸟截至 2027-01-05 23:59:59（北京时间） · 7 天冷静期 · 发票三字段：抬头 / 税号 / 邮箱</text>
+  <!-- price card -->
+  <rect x="880" y="110" width="512" height="306" rx="16" fill="#FFFFFF" stroke="#C9D6D1"/>
+  <text x="912" y="148" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#4A5A54">个人报名 · 早鸟价</text>
+  <text x="912" y="216" font-family="Microsoft YaHei, sans-serif" font-size="56" font-weight="700" fill="#0B5D4B">¥1,480</text>
+  <text x="1114" y="210" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#4A5A54" text-decoration="line-through">¥1,680</text>
+  <text x="912" y="246" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#4A5A54">早鸟价截至 2027-01-05 23:59:59，截止后恢复 1680 元</text>
+  <line x1="912" y1="264" x2="1360" y2="264" stroke="#C9D6D1"/>
+  <text x="912" y="294" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#14201C">企业团购（不与早鸟叠加）</text>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#14201C">
+    <rect x="912" y="306" width="104" height="42" rx="8" fill="#E4F1EC"/>
+    <text x="964" y="324" text-anchor="middle" font-weight="700" fill="#0B5D4B">5 人</text>
+    <text x="964" y="341" text-anchor="middle" font-size="12">1280 元/人</text>
+    <rect x="1026" y="306" width="104" height="42" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="1078" y="324" text-anchor="middle" font-weight="700">10 人</text>
+    <text x="1078" y="341" text-anchor="middle" font-size="12">1180 元/人</text>
+    <rect x="1140" y="306" width="104" height="42" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="1192" y="324" text-anchor="middle" font-weight="700">20 人</text>
+    <text x="1192" y="341" text-anchor="middle" font-size="12">1080 元/人</text>
+    <rect x="1254" y="306" width="104" height="42" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="1306" y="324" text-anchor="middle" font-weight="700">50 人</text>
+    <text x="1306" y="341" text-anchor="middle" font-size="12">980 元/人</text>
+  </g>
+  <text x="912" y="392" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#B45309">进入企业团购报价器并填写多步骤报名 →</text>
+  <!-- preview player block -->
+  <rect x="48" y="566" width="1344" height="190" rx="16" fill="#FFFFFF" stroke="#C9D6D1"/>
+  <text x="72" y="598" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#14201C">试看播放器 · 前 90 秒开放（源视频 3 分钟，详见 preview-player-states.svg）</text>
+  <rect x="72" y="612" width="380" height="126" rx="10" fill="#14201C"/>
+  <circle cx="262" cy="675" r="26" fill="#FFFFFF"/>
+  <path d="M254 663 L279 675 L254 687 Z" fill="#0B5D4B"/>
+  <rect x="88" y="706" width="348" height="6" rx="3" fill="#4A5A54"/>
+  <rect x="88" y="706" width="174" height="6" rx="3" fill="#B45309"/>
+  <line x1="262" y1="698" x2="262" y2="720" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="262" y="738" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#FFFFFF">试看止于 01:30</text>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#4A5A54">
+    <text x="484" y="636">· 状态：未播放 / 加载 / 播放中 / 试看结束 / 报错（写入 URL query：preview）</text>
+    <text x="484" y="664">· 进度条上有 38 个章节标记，当前章节随播放时间更新</text>
+    <text x="484" y="692">· 空格键播放 / 暂停，按钮 aria-pressed 同步</text>
+    <text x="484" y="720">· 播放到 01:30 自动停止，出现“试看结束，购买后解锁全部 38 节”</text>
+  </g>
+  <!-- module strip -->
+  <g font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#14201C">
+    <text x="48" y="794" font-size="15" font-weight="700">课程模块概览</text>
+    <rect x="48" y="806" width="206" height="58" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="64" y="830" font-weight="700">M1 叶片结构与损伤成因</text>
+    <text x="64" y="850" font-size="12" fill="#4A5A54">6 节</text>
+    <rect x="270" y="806" width="206" height="58" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="286" y="830" font-weight="700">M2 巡检与影像采集</text>
+    <text x="286" y="850" font-size="12" fill="#4A5A54">7 节</text>
+    <rect x="492" y="806" width="206" height="58" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="508" y="830" font-weight="700">M3 缺陷分级与判据</text>
+    <text x="508" y="850" font-size="12" fill="#4A5A54">7 节</text>
+    <rect x="714" y="806" width="206" height="58" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="730" y="830" font-weight="700">M4 修补工艺与材料</text>
+    <text x="730" y="850" font-size="12" fill="#4A5A54">6 节</text>
+    <rect x="936" y="806" width="206" height="58" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="952" y="830" font-weight="700">M5 海上窗口期与作业许可</text>
+    <text x="952" y="850" font-size="12" fill="#4A5A54">6 节</text>
+    <rect x="1158" y="806" width="206" height="58" rx="8" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <text x="1174" y="830" font-weight="700">M6 交付、验收与职业路径</text>
+    <text x="1174" y="850" font-size="12" fill="#4A5A54">6 节</text>
+  </g>
+  <text x="48" y="888" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#4A5A54">首屏线框 · 1440 × 900 · 岭风学堂《风机叶片检测与修复·高级班》（虚构品牌与课程）</text>
+</svg>

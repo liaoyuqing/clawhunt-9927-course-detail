@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "schema": "lingfeng.plans.v1",
+    "generatedBy": "scripts/generate-inputs.mjs",
+    "generatedAt": "2026-12-28",
+    "license": "CC-BY-4.0",
+    "fictional": true,
+    "currency": "CNY",
+    "note": "金额单位为分；金额与日期均为虚构业务设定。"
+  },
+  "currency": "CNY",
+  "individual": {
+    "id": "IND-1",
+    "label": "个人报名（1 人）",
+    "regularPriceCents": 168000,
+    "earlyBirdPriceCents": 148000,
+    "earlyBirdDeadline": "2027-01-05T23:59:59+08:00",
+    "earlyBirdNote": "早鸟价截至 2027-01-05 23:59:59（北京时间）；企业团购不叠加早鸟价。"
+  },
+  "enterprise": {
+    "tiers": [
+      {
+        "people": 5,
+        "pricePerPersonCents": 128000,
+        "label": "5 人档"
+      },
+      {
+        "people": 10,
+        "pricePerPersonCents": 118000,
+        "label": "10 人档"
+      },
+      {
+        "people": 20,
+        "pricePerPersonCents": 108000,
+        "label": "20 人档"
+      },
+      {
+        "people": 50,
+        "pricePerPersonCents": 98000,
+        "label": "50 人档"
+      }
+    ],
+    "allowedPeople": [
+      5,
+      10,
+      20,
+      50
+    ],
+    "note": "企业团购按整档报名，可选人数只有 5、10、20、50；报价器不接受其他人数。阶梯价不与早鸟价叠加。"
+  },
+  "refund": {
+    "coolingOffDays": 7,
+    "rule": "自支付成功之时起 7 个自然日内可无理由申请全额退款；超过 7 天按服务协议处理。"
+  },
+  "invoice": {
+    "requiredFields": [
+      "title",
+      "taxId",
+      "email"
+    ],
+    "labels": {
+      "title": "发票抬头",
+      "taxId": "税号",
+      "email": "接收邮箱"
+    },
+    "taxIdRule": "15、18 或 20 位大写字母与数字",
+    "type": "增值税电子普通发票"
+  },
+  "pricingTable": [
+    {
+      "tierId": "individual",
+      "label": "个人 1 人",
+      "people": 1,
+      "price": "早鸟 1480 元 / 标准 1680 元",
+      "note": "早鸟截至 2027-01-05 23:59:59"
+    },
+    {
+      "tierId": "tier-5",
+      "label": "企业 5 人",
+      "people": 5,
+      "price": "1280 元/人",
+      "note": "总价 6400 元"
+    },
+    {
+      "tierId": "tier-10",
+      "label": "企业 10 人",
+      "people": 10,
+      "price": "1180 元/人",
+      "note": "总价 11800 元"
+    },
+    {
+      "tierId": "tier-20",
+      "label": "企业 20 人",
+      "people": 20,
+      "price": "1080 元/人",
+      "note": "总价 21600 元"
+    },
+    {
+      "tierId": "tier-50",
+      "label": "企业 50 人",
+      "people": 50,
+      "price": "980 元/人",
+      "note": "总价 49000 元"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+﻿# 根级校验脚本实测（2026-12-28，干净安装与 verify 之后）
+运行目录：仓库根
+
+=== node scripts/check-parts.mjs
+brief: OK
+inputs: OK
+reference: OK
+rubric: OK
+4/4 parts present
+files in brief/: 7
+files in inputs/: 10
+files in reference/: 53
+files in rubric/: 1
+parts check OK
+EXIT=0
+
+=== node scripts/rubric-lint.mjs
+criteria: total=22 visual=6 functional=10 quantitative=6
+22 criteria, 0 subjective, 0 missing-method
+rubric lint OK
+EXIT=0
+
+=== node scripts/check-data.mjs
+inputs OK: 38 lessons, 6 modules, 34800s, 217 reviews (avg 4.38), 14 faqs, 4 enterprise tiers, 5 pricing rows, 3 SVGs
+pricing OK: individual 148000/168000 cents; enterprise 5=128000, 10=118000, 20=108000, 50=98000
+EXIT=0
+
+=== node scripts/check-series.mjs
+ours: scene=course-detail level=expert topic=虚构在线职业教育品牌岭风学堂的高级实操课《风机叶片检测与修复·高级班》课程详情页：38 节 / 6 模块 / 9 小时 40 分，2027-01-12 开课，90 秒试看、星级与关键词评价筛选、五档企业团购报价与三步报名 shingles=195
+[series] vs 8224 (旧港区潮汐博物馆 · 常设展导览与参观预约（Visual Coding 网站开发）): shingle15=0.0000 threshold=0.3 => OK
+[series] vs 8359 (澄澜环境 · 工业废水零排放与中水回用 EPC 服务商官网（Visual Coding 网站开发）): shingle15=0.0000 threshold=0.3 => OK
+[series] vs 2024 (会员空间平台 · 课程目录页（小程序/接口类，非 Visual Coding）): shingle15=0.0000 threshold=0.3 => OK
+[series] vs 2029 (会员空间平台 · 小程序学院课程详情页与报名按钮状态（小程序，非 Visual Coding）): shingle15=0.0000 threshold=0.3 => OK
+[series] vs 1918 (会员空间平台 · 课程详情页（接口/字段类，非 Visual Coding）): shingle15=0.0000 threshold=0.3 => OK
+scene=course-detail, level=expert
+0 conflict
+series check OK: 15-char shingle dedup against known comparison projects
+EXIT=0
+
+=== node scripts/check-traceability.mjs
+requirements=15 rubric_refs=22 missing=0
+traceability OK: 15 requirement ids mapped, 22 rubric ids referenced, 49 paths exist
+EXIT=0
+

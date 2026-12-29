@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+  <title id="title">试看播放器五态状态图</title>
+  <desc id="desc">试看播放器的未播放、加载、播放中、试看结束、报错五个状态，及其进入条件、URL query 值与对应文案。</desc>
+  <rect width="1280" height="760" fill="#F4F7F5"/>
+  <text x="48" y="56" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#14201C">试看播放器状态图 · 90 秒边界与 URL query</text>
+  <text x="48" y="88" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#4A5A54">源视频 180 秒；试看只开放到 00:90（01:30）。状态写入 URL query：preview=idle | loading | playing | ended | error</text>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4A5A54"/></marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#B3261E"/></marker>
+  </defs>
+  <!-- nodes -->
+  <g font-family="Microsoft YaHei, sans-serif">
+    <!-- idle -->
+    <rect x="48" y="150" width="212" height="150" rx="16" fill="#FFFFFF" stroke="#0B5D4B" stroke-width="2"/>
+    <rect x="68" y="168" width="76" height="28" rx="14" fill="#E4F1EC"/>
+    <text x="106" y="188" text-anchor="middle" font-size="14" font-weight="700" fill="#0B5D4B">未播放</text>
+    <text x="68" y="222" font-size="15" font-weight="700" fill="#14201C">idle</text>
+    <text x="68" y="248" font-size="13" fill="#4A5A54">文案：点击播放，试看 90 秒</text>
+    <text x="68" y="270" font-size="13" fill="#4A5A54">按钮：aria-pressed=false</text>
+    <text x="68" y="292" font-size="13" fill="#B45309">query: preview=idle</text>
+    <!-- loading -->
+    <rect x="330" y="150" width="212" height="150" rx="16" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <rect x="350" y="168" width="64" height="28" rx="14" fill="#FFF3E0"/>
+    <text x="382" y="188" text-anchor="middle" font-size="14" font-weight="700" fill="#8A3E06">加载</text>
+    <text x="350" y="222" font-size="15" font-weight="700" fill="#14201C">loading</text>
+    <text x="350" y="248" font-size="13" fill="#4A5A54">文案：正在准备试看片段…</text>
+    <text x="350" y="270" font-size="13" fill="#4A5A54">进入：点击播放 / waiting 事件</text>
+    <text x="350" y="292" font-size="13" fill="#B45309">query: preview=loading</text>
+    <!-- playing -->
+    <rect x="612" y="150" width="212" height="150" rx="16" fill="#FFFFFF" stroke="#C9D6D1"/>
+    <rect x="632" y="168" width="76" height="28" rx="14" fill="#E4F1EC"/>
+    <text x="670" y="188" text-anchor="middle" font-size="14" font-weight="700" fill="#0B5D4B">播放中</text>
+    <text x="632" y="222" font-size="15" font-weight="700" fill="#14201C">playing</text>
+    <text x="632" y="248" font-size="13" fill="#4A5A54">按钮：aria-pressed=true</text>
+    <text x="632" y="270" font-size="13" fill="#4A5A54">进度：00:00 – 01:30</text>
+    <text x="632" y="292" font-size="13" fill="#B45309">query: preview=playing</text>
+    <!-- ended -->
+    <rect x="894" y="150" width="338" height="150" rx="16" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+    <rect x="914" y="168" width="94" height="28" rx="14" fill="#FFF3E0"/>
+    <text x="961" y="188" text-anchor="middle" font-size="14" font-weight="700" fill="#8A3E06">试看结束</text>
+    <text x="914" y="222" font-size="15" font-weight="700" fill="#14201C">ended</text>
+    <text x="914" y="248" font-size="13" fill="#14201C">文案：试看结束，购买后解锁全部 38 节</text>
+    <text x="914" y="270" font-size="13" fill="#4A5A54">条件：currentTime ≥ 90 或拖动超过 90</text>
+    <text x="914" y="292" font-size="13" fill="#B45309">query: preview=ended&amp;t=90</text>
+    <!-- error -->
+    <rect x="330" y="430" width="212" height="160" rx="16" fill="#FFFFFF" stroke="#B3261E" stroke-width="2"/>
+    <rect x="350" y="448" width="64" height="28" rx="14" fill="#FDECEA"/>
+    <text x="382" y="468" text-anchor="middle" font-size="14" font-weight="700" fill="#B3261E">报错</text>
+    <text x="350" y="502" font-size="15" font-weight="700" fill="#14201C">error</text>
+    <text x="350" y="528" font-size="13" fill="#14201C">文案：试看片段加载失败，请重试</text>
+    <text x="350" y="550" font-size="13" fill="#4A5A54">进入：video error 事件</text>
+    <text x="350" y="572" font-size="13" fill="#B45309">query: preview=error</text>
+  </g>
+  <!-- arrows -->
+  <g stroke="#4A5A54" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M260 225 L326 225"/>
+    <path d="M542 225 L608 225"/>
+    <path d="M824 225 L890 225"/>
+    <path d="M470 150 L470 130 L718 130 L718 146"/>
+    <path d="M470 300 L470 352 L470 426"/>
+    <path d="M542 510 L610 510 L610 470 L806 470 L894 300 L894 304" marker-end="url(#arrow)"/>
+  </g>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#4A5A54">
+    <text x="262" y="214">点击播放</text>
+    <text x="544" y="214">canplay / playing</text>
+    <text x="826" y="214">到达 01:30</text>
+    <text x="468" y="120">拖动超过 01:30 时钳制回 01:30 并直接进入 ended</text>
+    <text x="478" y="382">video error</text>
+    <text x="620" y="460">重试（重新加载视频）</text>
+    <text x="930" y="480" fill="#0B5D4B">购买后解锁全部 38 节，试看状态不写入账号或后端</text>
+    <text x="930" y="506">播放器为自研组件，src 指向 /media/preview-3min.mp4</text>
+  </g>
+  <!-- 38 markers note -->
+  <rect x="48" y="640" width="1184" height="78" rx="12" fill="#FFFFFF" stroke="#C9D6D1"/>
+  <text x="72" y="672" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#14201C">38 个章节标记</text>
+  <text x="72" y="698" font-family="Microsoft YaHei, sans-serif" font-size="13" fill="#4A5A54">按 course.json 中各节起始秒数在 180 秒时间轴上的比例定位；当前章节标签随 currentTime 更新；章节标记不可点击越过 90 秒边界。</text>
+  <text x="48" y="744" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#4A5A54">试看播放器状态图 · 岭风学堂《风机叶片检测与修复·高级班》（虚构品牌与课程）</text>
+</svg>

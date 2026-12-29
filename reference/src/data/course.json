@@ -1,0 +1,455 @@
+{
+  "meta": {
+    "schema": "lingfeng.course.v1",
+    "generatedBy": "scripts/generate-inputs.mjs",
+    "generatedAt": "2026-12-28",
+    "license": "CC-BY-4.0",
+    "fictional": true
+  },
+  "brand": {
+    "name": "岭风学堂",
+    "latinName": "Lingfeng Academy",
+    "tagline": "把现场经验，练成可复用的手艺",
+    "positioning": "专注风电运维与复合材料修复的在线实操职业教育品牌（虚构）",
+    "foundedYear": 2021,
+    "serviceHours": "周一至周六 09:00–20:00（北京时间）"
+  },
+  "course": {
+    "id": "LF-BLADE-ADV-2027",
+    "title": "风机叶片检测与修复·高级班",
+    "subtitle": "从影像判读到海上窗口期作业，38 节完成一次可验收的缺陷处置闭环",
+    "level": "高级",
+    "audience": [
+      "风电运维技师",
+      "叶片检修班组长",
+      "新能源运维转岗工程师"
+    ],
+    "instructor": {
+      "name": "宋知远",
+      "title": "岭风学堂首席实操讲师（虚构）",
+      "experienceYears": 12,
+      "bio": "虚构讲师。设定为 12 年陆上与海上风机叶片检修经历，长期负责缺陷分级复核与修补方案评审；在本课程中讲授影像判读、缺陷分级、修补工艺与海上窗口期作业。",
+      "credentials": [
+        "虚构：陆上及海上叶片检修 12 年",
+        "虚构：主导 3 套缺陷分级卡的现场落地",
+        "虚构：带教检修班组 40 余人"
+      ],
+      "fictional": true
+    },
+    "startDate": "2027-01-12",
+    "startTime": "09:00",
+    "timezone": "Asia/Shanghai",
+    "format": "线上直播 + 永久回看 + 2 次线上实操评审",
+    "totalLessons": 38,
+    "moduleCount": 6,
+    "totalDurationSeconds": 34800,
+    "previewSeconds": 90,
+    "previewVideo": {
+      "src": "/media/preview-3min.mp4",
+      "poster": "/media/preview-poster.svg",
+      "durationSeconds": 180,
+      "title": "《风机叶片检测与修复·高级班》试看片段"
+    },
+    "outcomes": [
+      "独立完成叶片影像采集、筛选与归档",
+      "按 Ⅰ–Ⅳ 级判据给出有证据链的缺陷分级",
+      "在手糊、注胶与预浸料修补之间做出工艺选择",
+      "核算海上气象与潮汐窗口并准备作业许可",
+      "用修补记录单与影像证据完成交付验收",
+      "完成一份可用于班组复盘的结业修补方案"
+    ],
+    "certificate": "结业需完成 38 节学习并提交结业修补方案，评审通过后发放电子结业证明（虚构）。",
+    "prerequisites": "建议具备 1 年以上风电运维或复合材料相关现场经验；无经验者需先完成先修课《复合材料基础》。",
+    "seatsPerCohort": 120,
+    "nextCohort": {
+      "startDate": "2027-01-12",
+      "startTime": "09:00",
+      "timezone": "Asia/Shanghai",
+      "seatNote": "线上直播席位 120 个，回看不限席位"
+    }
+  },
+  "modules": [
+    {
+      "id": "M1",
+      "title": "叶片结构与损伤成因",
+      "outcomes": [
+        "读懂复合材料铺层与主梁受力路径",
+        "按成因链整理缺陷证据"
+      ],
+      "startSeconds": 0,
+      "durationSeconds": 5640,
+      "lessonCount": 6,
+      "lessons": [
+        {
+          "id": "L01",
+          "title": "风电叶片复合材料铺层与受力路径",
+          "moduleId": "M1",
+          "durationSeconds": 960,
+          "preview": true,
+          "chapterStartSeconds": 0
+        },
+        {
+          "id": "L02",
+          "title": "主梁、腹板与叶根连接结构识图",
+          "moduleId": "M1",
+          "durationSeconds": 900,
+          "preview": false,
+          "chapterStartSeconds": 960
+        },
+        {
+          "id": "L03",
+          "title": "陆地与海上机组的载荷差异",
+          "moduleId": "M1",
+          "durationSeconds": 780,
+          "preview": false,
+          "chapterStartSeconds": 1860
+        },
+        {
+          "id": "L04",
+          "title": "运输、吊装与运行期损伤谱",
+          "moduleId": "M1",
+          "durationSeconds": 900,
+          "preview": false,
+          "chapterStartSeconds": 2640
+        },
+        {
+          "id": "L05",
+          "title": "典型缺陷的成因链与取证思路",
+          "moduleId": "M1",
+          "durationSeconds": 1020,
+          "preview": false,
+          "chapterStartSeconds": 3540
+        },
+        {
+          "id": "L06",
+          "title": "模块一实操测验：从照片判断损伤类型",
+          "moduleId": "M1",
+          "durationSeconds": 1080,
+          "preview": false,
+          "chapterStartSeconds": 4560
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "title": "巡检与影像采集",
+      "outcomes": [
+        "制定望远镜与无人机巡检站位",
+        "按清晰度与重叠率验收影像"
+      ],
+      "startSeconds": 5640,
+      "durationSeconds": 6300,
+      "lessonCount": 7,
+      "lessons": [
+        {
+          "id": "L07",
+          "title": "望远镜巡检的站位与光照选择",
+          "moduleId": "M2",
+          "durationSeconds": 960,
+          "preview": false,
+          "chapterStartSeconds": 5640
+        },
+        {
+          "id": "L08",
+          "title": "无人机巡检航线与安全边界",
+          "moduleId": "M2",
+          "durationSeconds": 1020,
+          "preview": false,
+          "chapterStartSeconds": 6600
+        },
+        {
+          "id": "L09",
+          "title": "叶片表面影像的清晰度与重叠率",
+          "moduleId": "M2",
+          "durationSeconds": 900,
+          "preview": false,
+          "chapterStartSeconds": 7620
+        },
+        {
+          "id": "L10",
+          "title": "无人机与望远镜影像对照",
+          "moduleId": "M2",
+          "durationSeconds": 960,
+          "preview": true,
+          "chapterStartSeconds": 8520
+        },
+        {
+          "id": "L11",
+          "title": "雷击损伤的识别与记录",
+          "moduleId": "M2",
+          "durationSeconds": 900,
+          "preview": false,
+          "chapterStartSeconds": 9480
+        },
+        {
+          "id": "L12",
+          "title": "前缘侵蚀与胶衣剥落的判读",
+          "moduleId": "M2",
+          "durationSeconds": 840,
+          "preview": false,
+          "chapterStartSeconds": 10380
+        },
+        {
+          "id": "L13",
+          "title": "影像归档命名与元数据清单",
+          "moduleId": "M2",
+          "durationSeconds": 720,
+          "preview": false,
+          "chapterStartSeconds": 11220
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "title": "缺陷分级与判据",
+      "outcomes": [
+        "按 Ⅰ–Ⅳ 级判据完成缺陷分级",
+        "组织多视角证据链复核"
+      ],
+      "startSeconds": 11940,
+      "durationSeconds": 6960,
+      "lessonCount": 7,
+      "lessons": [
+        {
+          "id": "L14",
+          "title": "Ⅰ级缺陷：可继续运行的外观异常",
+          "moduleId": "M3",
+          "durationSeconds": 900,
+          "preview": false,
+          "chapterStartSeconds": 11940
+        },
+        {
+          "id": "L15",
+          "title": "Ⅱ级缺陷：限期复检的早期损伤",
+          "moduleId": "M3",
+          "durationSeconds": 960,
+          "preview": false,
+          "chapterStartSeconds": 12840
+        },
+        {
+          "id": "L16",
+          "title": "Ⅲ级缺陷：结构件的可见损伤",
+          "moduleId": "M3",
+          "durationSeconds": 1020,
+          "preview": false,
+          "chapterStartSeconds": 13800
+        },
+        {
+          "id": "L17",
+          "title": "Ⅳ级缺陷：需要停机处置的情形",
+          "moduleId": "M3",
+          "durationSeconds": 1080,
+          "preview": false,
+          "chapterStartSeconds": 14820
+        },
+        {
+          "id": "L18",
+          "title": "缺陷分级卡的使用与边界案例",
+          "moduleId": "M3",
+          "durationSeconds": 960,
+          "preview": false,
+          "chapterStartSeconds": 15900
+        },
+        {
+          "id": "L19",
+          "title": "多视角证据链与复核记录",
+          "moduleId": "M3",
+          "durationSeconds": 900,
+          "preview": false,
+          "chapterStartSeconds": 16860
+        },
+        {
+          "id": "L20",
+          "title": "分级案例：叶根裂纹与雷击复合损伤",
+          "moduleId": "M3",
+          "durationSeconds": 1140,
+          "preview": true,
+          "chapterStartSeconds": 17760
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "修补工艺与材料",
+      "outcomes": [
+        "按缺陷类型选择手糊、注胶或预浸料工艺",
+        "控制固化窗口并完成外观验收"
+      ],
+      "startSeconds": 18900,
+      "durationSeconds": 5580,
+      "lessonCount": 6,
+      "lessons": [
+        {
+          "id": "L21",
+          "title": "手糊修补：材料配比与固化窗口",
+          "moduleId": "M4",
+          "durationSeconds": 960,
+          "preview": false,
+          "chapterStartSeconds": 18900
+        },
+        {
+          "id": "L22",
+          "title": "注胶修补：注入口选择与压力控制",
+          "moduleId": "M4",
+          "durationSeconds": 1020,
+          "preview": false,
+          "chapterStartSeconds": 19860
+        },
+        {
+          "id": "L23",
+          "title": "预浸料修补：真空袋与温控流程",
+          "moduleId": "M4",
+          "durationSeconds": 1080,
+          "preview": false,
+          "chapterStartSeconds": 20880
+        },
+        {
+          "id": "L24",
+          "title": "打磨坡口与层间打磨质量",
+          "moduleId": "M4",
+          "durationSeconds": 840,
+          "preview": false,
+          "chapterStartSeconds": 21960
+        },
+        {
+          "id": "L25",
+          "title": "固化度检查与修补后外观验收",
+          "moduleId": "M4",
+          "durationSeconds": 780,
+          "preview": false,
+          "chapterStartSeconds": 22800
+        },
+        {
+          "id": "L26",
+          "title": "工艺选择决策树：从缺陷到方案",
+          "moduleId": "M4",
+          "durationSeconds": 900,
+          "preview": false,
+          "chapterStartSeconds": 23580
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "海上窗口期与作业许可",
+      "outcomes": [
+        "核算气象与潮汐窗口",
+        "完成作业许可与停工复评"
+      ],
+      "startSeconds": 24480,
+      "durationSeconds": 5100,
+      "lessonCount": 6,
+      "lessons": [
+        {
+          "id": "L27",
+          "title": "海上气象窗口与潮汐窗口",
+          "moduleId": "M5",
+          "durationSeconds": 900,
+          "preview": false,
+          "chapterStartSeconds": 24480
+        },
+        {
+          "id": "L28",
+          "title": "作业许可与工具箱会议",
+          "moduleId": "M5",
+          "durationSeconds": 720,
+          "preview": false,
+          "chapterStartSeconds": 25380
+        },
+        {
+          "id": "L29",
+          "title": "高空与受限空间风险控制",
+          "moduleId": "M5",
+          "durationSeconds": 840,
+          "preview": false,
+          "chapterStartSeconds": 26100
+        },
+        {
+          "id": "L30",
+          "title": "海上吊装与人员转运协同",
+          "moduleId": "M5",
+          "durationSeconds": 780,
+          "preview": false,
+          "chapterStartSeconds": 26940
+        },
+        {
+          "id": "L31",
+          "title": "窗口期变更与停工复评",
+          "moduleId": "M5",
+          "durationSeconds": 900,
+          "preview": false,
+          "chapterStartSeconds": 27720
+        },
+        {
+          "id": "L32",
+          "title": "海上修补案例复盘",
+          "moduleId": "M5",
+          "durationSeconds": 960,
+          "preview": false,
+          "chapterStartSeconds": 28620
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "title": "交付、验收与职业路径",
+      "outcomes": [
+        "形成可审计的修补记录单",
+        "准备质保期争议证据与结业方案"
+      ],
+      "startSeconds": 29580,
+      "durationSeconds": 5220,
+      "lessonCount": 6,
+      "lessons": [
+        {
+          "id": "L33",
+          "title": "修补记录单与影像归档",
+          "moduleId": "M6",
+          "durationSeconds": 840,
+          "preview": false,
+          "chapterStartSeconds": 29580
+        },
+        {
+          "id": "L34",
+          "title": "与业主、主机商的责任边界",
+          "moduleId": "M6",
+          "durationSeconds": 780,
+          "preview": false,
+          "chapterStartSeconds": 30420
+        },
+        {
+          "id": "L35",
+          "title": "质保期常见争议与证据准备",
+          "moduleId": "M6",
+          "durationSeconds": 900,
+          "preview": false,
+          "chapterStartSeconds": 31200
+        },
+        {
+          "id": "L36",
+          "title": "从技师到检测班组长",
+          "moduleId": "M6",
+          "durationSeconds": 720,
+          "preview": false,
+          "chapterStartSeconds": 32100
+        },
+        {
+          "id": "L37",
+          "title": "结业项目说明：一份完整修补方案",
+          "moduleId": "M6",
+          "durationSeconds": 1020,
+          "preview": false,
+          "chapterStartSeconds": 32820
+        },
+        {
+          "id": "L38",
+          "title": "结业答辩与后续学习路径",
+          "moduleId": "M6",
+          "durationSeconds": 960,
+          "preview": false,
+          "chapterStartSeconds": 33840
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3157 @@
+{
+  "meta": {
+    "schema": "lingfeng.reviews.v1",
+    "generatedBy": "scripts/generate-inputs.mjs",
+    "generatedAt": "2026-12-28",
+    "license": "CC-BY-4.0",
+    "fictional": true,
+    "note": "全部为自编虚构评价，作者为虚构昵称，不含任何真实学员信息。"
+  },
+  "summary": {
+    "count": 217,
+    "average": 4.38,
+    "distribution": {
+      "1": 4,
+      "2": 8,
+      "3": 22,
+      "4": 51,
+      "5": 132
+    },
+    "withVideo": 31
+  },
+  "reviews": [
+    {
+      "id": "RV-0001",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-12-19",
+      "author": "海风检修员",
+      "title": "判读清楚，回看能补",
+      "body": "大纲清楚，38 节的安排对上班族友好，回看体验不错。",
+      "tags": [
+        "答疑",
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0002",
+      "stars": 3,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-12-17",
+      "author": "轮毂里的扳手",
+      "title": "影像部分案例偏少",
+      "body": "影像采集部分内容好，但案例视频偏少，靠讲义补。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0003",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-12-17",
+      "author": "铺层判读员",
+      "title": "分级边界讲得细",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "实操",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0004",
+      "stars": 1,
+      "source": "企业内训",
+      "hasVideo": true,
+      "date": "2026-12-17",
+      "author": "巡检航线的阿岚",
+      "title": "开课前的信息不全",
+      "body": "开课前的页面信息不全，后来补上了大纲；先给低分，观望后续更新。",
+      "tags": [
+        "案例",
+        "作业许可"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0005",
+      "stars": 3,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-12-16",
+      "author": "复合材料小陈",
+      "title": "影像部分案例偏少",
+      "body": "基础结构讲得细，后半段节奏偏快，需要自己反复回看。",
+      "tags": [
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0006",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": true,
+      "date": "2026-12-16",
+      "author": "巡检航线的阿岚",
+      "title": "判读清楚，回看能补",
+      "body": "大纲清楚，38 节的安排对上班族友好，回看体验不错。",
+      "tags": [
+        "实操",
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0007",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-12-15",
+      "author": "胶衣修补匠",
+      "title": "铺层判读讲透了",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0008",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-12-15",
+      "author": "海风检修员",
+      "title": "分级边界讲得细",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0009",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-12-13",
+      "author": "轮毂里的扳手",
+      "title": "分级边界讲得细",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "大纲",
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0010",
+      "stars": 1,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-12-12",
+      "author": "复合材料小陈",
+      "title": "开课前的信息不全",
+      "body": "开课前的页面信息不全，后来补上了大纲；先给低分，观望后续更新。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0011",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-12-12",
+      "author": "胶衣修补匠",
+      "title": "整体不错",
+      "body": "修补工艺章节节奏紧凑，建议先看完模块二再来。",
+      "tags": [
+        "案例",
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0012",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-12-12",
+      "author": "叶片班组老周",
+      "title": "试看就能看出功底",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0013",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-12-09",
+      "author": "塔筒下的笔记",
+      "title": "试看就能看出功底",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0014",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-12-09",
+      "author": "叶片医生学徒",
+      "title": "分级边界讲得细",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "修补"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0015",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-12-08",
+      "author": "塔筒下的笔记",
+      "title": "试看就能看出功底",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0016",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-12-07",
+      "author": "云端巡检员",
+      "title": "内容扎实，案例多",
+      "body": "修补工艺章节节奏紧凑，建议先看完模块二再来。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0017",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-12-05",
+      "author": "胶衣修补匠",
+      "title": "分级边界讲得细",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0018",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-12-05",
+      "author": "叶片医生学徒",
+      "title": "分级边界讲得细",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0019",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-12-04",
+      "author": "轮毂里的扳手",
+      "title": "整体不错",
+      "body": "大纲清楚，38 节的安排对上班族友好，回看体验不错。",
+      "tags": [
+        "实操",
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0020",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-12-03",
+      "author": "海风检修员",
+      "title": "试看就能看出功底",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0021",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-12-03",
+      "author": "叶片班组老周",
+      "title": "海上窗口期很实用",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "作业许可",
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0022",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-12-01",
+      "author": "巡检航线的阿岚",
+      "title": "整体不错",
+      "body": "作业许可那节很贴近现场，练习题再多一点会更好。",
+      "tags": [
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0023",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-30",
+      "author": "胶衣修补匠",
+      "title": "工艺决策树值得反复看",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0024",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-29",
+      "author": "潮汐表读者",
+      "title": "试看就能看出功底",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "答疑",
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0025",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-29",
+      "author": "胶衣修补匠",
+      "title": "工艺决策树值得反复看",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0026",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-29",
+      "author": "潮汐表读者",
+      "title": "案例贴近现场",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "作业许可",
+        "实操"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0027",
+      "stars": 3,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-28",
+      "author": "高空作业票",
+      "title": "期待更多固化窗口数据",
+      "body": "基础结构讲得细，后半段节奏偏快，需要自己反复回看。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0028",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-27",
+      "author": "叶根螺栓",
+      "title": "分级边界讲得细",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0029",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-27",
+      "author": "轮毂里的扳手",
+      "title": "答疑解决了老问题",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0030",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-11-27",
+      "author": "潮汐表读者",
+      "title": "答疑解决了老问题",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0031",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-11-25",
+      "author": "海上窗口期",
+      "title": "答疑解决了老问题",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0032",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-25",
+      "author": "巡检航线的阿岚",
+      "title": "案例贴近现场",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "大纲",
+        "实操"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0033",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-25",
+      "author": "叶片医生学徒",
+      "title": "试看就能看出功底",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "答疑",
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0034",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-25",
+      "author": "叶根螺栓",
+      "title": "整体不错",
+      "body": "作业许可那节很贴近现场，练习题再多一点会更好。",
+      "tags": [
+        "大纲",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0035",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-24",
+      "author": "运维值班小谢",
+      "title": "节奏紧凑但值得",
+      "body": "内容扎实，案例多；如果能多给几套海上修补的完整影像就更好了。",
+      "tags": [
+        "作业许可",
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0036",
+      "stars": 3,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-24",
+      "author": "叶片医生学徒",
+      "title": "期待更多固化窗口数据",
+      "body": "影像采集部分内容好，但案例视频偏少，靠讲义补。",
+      "tags": [
+        "实操",
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0037",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-22",
+      "author": "运维值班小谢",
+      "title": "分级边界讲得细",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0038",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": true,
+      "date": "2026-11-22",
+      "author": "海风检修员",
+      "title": "答疑解决了老问题",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "答疑",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0039",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-21",
+      "author": "叶片班组老周",
+      "title": "海上窗口期很实用",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0040",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-21",
+      "author": "叶片医生学徒",
+      "title": "节奏紧凑但值得",
+      "body": "判读部分讲得清楚，答疑稍微滞后，回看能补上。",
+      "tags": [
+        "实操"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0041",
+      "stars": 3,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-20",
+      "author": "叶根螺栓",
+      "title": "影像部分案例偏少",
+      "body": "影像采集部分内容好，但案例视频偏少，靠讲义补。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0042",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-20",
+      "author": "海上窗口期",
+      "title": "铺层判读讲透了",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "影像判读",
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0043",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-20",
+      "author": "巡检航线的阿岚",
+      "title": "贴近现场",
+      "body": "作业许可那节很贴近现场，练习题再多一点会更好。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0044",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-19",
+      "author": "轮毂里的扳手",
+      "title": "案例贴近现场",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "案例",
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0045",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-11-19",
+      "author": "海上窗口期",
+      "title": "答疑解决了老问题",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0046",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-19",
+      "author": "胶衣修补匠",
+      "title": "海上窗口期很实用",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "海上",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0047",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-18",
+      "author": "铺层判读员",
+      "title": "工艺决策树值得反复看",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0048",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": true,
+      "date": "2026-11-17",
+      "author": "铺层判读员",
+      "title": "节奏紧凑但值得",
+      "body": "修补工艺章节节奏紧凑，建议先看完模块二再来。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0049",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-17",
+      "author": "铺层判读员",
+      "title": "答疑解决了老问题",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "修补",
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0050",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-16",
+      "author": "海上窗口期",
+      "title": "答疑解决了老问题",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "实操"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0051",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-16",
+      "author": "巡检航线的阿岚",
+      "title": "铺层判读讲透了",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0052",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-16",
+      "author": "铺层判读员",
+      "title": "内容扎实，案例多",
+      "body": "作业许可那节很贴近现场，练习题再多一点会更好。",
+      "tags": [
+        "海上",
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0053",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-16",
+      "author": "潮汐表读者",
+      "title": "节奏紧凑但值得",
+      "body": "判读部分讲得清楚，答疑稍微滞后，回看能补上。",
+      "tags": [
+        "影像判读",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0054",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-15",
+      "author": "运维值班小谢",
+      "title": "答疑解决了老问题",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "案例",
+        "答疑"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0055",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-15",
+      "author": "海上窗口期",
+      "title": "工艺决策树值得反复看",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "修补",
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0056",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-14",
+      "author": "海风检修员",
+      "title": "内容扎实，案例多",
+      "body": "判读部分讲得清楚，答疑稍微滞后，回看能补上。",
+      "tags": [
+        "案例",
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0057",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-14",
+      "author": "叶片班组老周",
+      "title": "工艺决策树值得反复看",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "案例",
+        "大纲"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0058",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-14",
+      "author": "叶片班组老周",
+      "title": "节奏紧凑但值得",
+      "body": "判读部分讲得清楚，答疑稍微滞后，回看能补上。",
+      "tags": [
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0059",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-14",
+      "author": "叶片班组老周",
+      "title": "铺层判读讲透了",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "作业许可",
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0060",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-14",
+      "author": "复合材料小陈",
+      "title": "海上窗口期很实用",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0061",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-13",
+      "author": "海风检修员",
+      "title": "分级边界讲得细",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0062",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-13",
+      "author": "高空作业票",
+      "title": "海上窗口期很实用",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0063",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-13",
+      "author": "巡检航线的阿岚",
+      "title": "试看就能看出功底",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0064",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-13",
+      "author": "巡检航线的阿岚",
+      "title": "试看就能看出功底",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "答疑",
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0065",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-13",
+      "author": "运维值班小谢",
+      "title": "答疑解决了老问题",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0066",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-13",
+      "author": "班组学习委员",
+      "title": "铺层判读讲透了",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "案例",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0067",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-12",
+      "author": "高空作业票",
+      "title": "试看就能看出功底",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "作业许可",
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0068",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": true,
+      "date": "2026-11-12",
+      "author": "潮汐表读者",
+      "title": "大纲安排友好",
+      "body": "作业许可那节很贴近现场，练习题再多一点会更好。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0069",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-12",
+      "author": "复合材料小陈",
+      "title": "铺层判读讲透了",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0070",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-11",
+      "author": "胶衣修补匠",
+      "title": "答疑解决了老问题",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0071",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-10",
+      "author": "云端巡检员",
+      "title": "答疑解决了老问题",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "修补",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0072",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-10",
+      "author": "塔筒下的笔记",
+      "title": "案例贴近现场",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "修补",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0073",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-09",
+      "author": "叶片班组老周",
+      "title": "工艺决策树值得反复看",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0074",
+      "stars": 3,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-08",
+      "author": "运维值班小谢",
+      "title": "影像部分案例偏少",
+      "body": "影像采集部分内容好，但案例视频偏少，靠讲义补。",
+      "tags": [
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0075",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-11-08",
+      "author": "巡检航线的阿岚",
+      "title": "案例贴近现场",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0076",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": true,
+      "date": "2026-11-06",
+      "author": "胶衣修补匠",
+      "title": "工艺决策树值得反复看",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "海上"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0077",
+      "stars": 3,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-11-06",
+      "author": "巡检航线的阿岚",
+      "title": "内容扎实但节奏偏快",
+      "body": "修补材料配比讲得可以，期待补充不同气温下的固化窗口。",
+      "tags": [
+        "海上",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0078",
+      "stars": 2,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-05",
+      "author": "潮汐表读者",
+      "title": "章节顺序有点乱",
+      "body": "修补工艺演示偏理论，希望增加现场打磨坡口的近景镜头。",
+      "tags": [
+        "影像判读",
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0079",
+      "stars": 3,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-04",
+      "author": "海上窗口期",
+      "title": "影像部分案例偏少",
+      "body": "基础结构讲得细，后半段节奏偏快，需要自己反复回看。",
+      "tags": [
+        "案例"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0080",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-11-02",
+      "author": "铺层判读员",
+      "title": "整体不错",
+      "body": "大纲清楚，38 节的安排对上班族友好，回看体验不错。",
+      "tags": [
+        "海上",
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0081",
+      "stars": 2,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-10-31",
+      "author": "叶根螺栓",
+      "title": "演示偏理论",
+      "body": "课程更新前的章节顺序有点乱，找讲义花了些时间。",
+      "tags": [
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0082",
+      "stars": 3,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-30",
+      "author": "塔筒下的笔记",
+      "title": "期待更多固化窗口数据",
+      "body": "基础结构讲得细，后半段节奏偏快，需要自己反复回看。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0083",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-10-27",
+      "author": "轮毂里的扳手",
+      "title": "节奏紧凑但值得",
+      "body": "大纲清楚，38 节的安排对上班族友好，回看体验不错。",
+      "tags": [
+        "作业许可",
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0084",
+      "stars": 3,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-10-27",
+      "author": "铺层判读员",
+      "title": "内容扎实但节奏偏快",
+      "body": "基础结构讲得细，后半段节奏偏快，需要自己反复回看。",
+      "tags": [
+        "海上",
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0085",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-26",
+      "author": "运维值班小谢",
+      "title": "分级边界讲得细",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0086",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-26",
+      "author": "运维值班小谢",
+      "title": "整体不错",
+      "body": "作业许可那节很贴近现场，练习题再多一点会更好。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0087",
+      "stars": 3,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-25",
+      "author": "复合材料小陈",
+      "title": "内容扎实但节奏偏快",
+      "body": "修补材料配比讲得可以，期待补充不同气温下的固化窗口。",
+      "tags": [
+        "答疑",
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0088",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-25",
+      "author": "叶片医生学徒",
+      "title": "试看就能看出功底",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "实操",
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0089",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-25",
+      "author": "叶片班组老周",
+      "title": "节奏紧凑但值得",
+      "body": "大纲清楚，38 节的安排对上班族友好，回看体验不错。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0090",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-24",
+      "author": "复合材料小陈",
+      "title": "答疑解决了老问题",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0091",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-24",
+      "author": "巡检航线的阿岚",
+      "title": "分级边界讲得细",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0092",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-10-24",
+      "author": "运维值班小谢",
+      "title": "答疑解决了老问题",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "修补",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0093",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-23",
+      "author": "铺层判读员",
+      "title": "工艺决策树值得反复看",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "大纲",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0094",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-23",
+      "author": "铺层判读员",
+      "title": "节奏紧凑但值得",
+      "body": "判读部分讲得清楚，答疑稍微滞后，回看能补上。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0095",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-10-22",
+      "author": "海风检修员",
+      "title": "判读清楚，回看能补",
+      "body": "大纲清楚，38 节的安排对上班族友好，回看体验不错。",
+      "tags": [
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0096",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-21",
+      "author": "塔筒下的笔记",
+      "title": "分级边界讲得细",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "影像判读",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0097",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-10-21",
+      "author": "巡检航线的阿岚",
+      "title": "铺层判读讲透了",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0098",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": true,
+      "date": "2026-10-20",
+      "author": "云端巡检员",
+      "title": "试看就能看出功底",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0099",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-10-20",
+      "author": "海风检修员",
+      "title": "案例贴近现场",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "海上"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0100",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-20",
+      "author": "复合材料小陈",
+      "title": "铺层判读讲透了",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0101",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-19",
+      "author": "潮汐表读者",
+      "title": "分级边界讲得细",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "实操",
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0102",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-10-18",
+      "author": "运维值班小谢",
+      "title": "答疑解决了老问题",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "影像判读",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0103",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-16",
+      "author": "轮毂里的扳手",
+      "title": "分级边界讲得细",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0104",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-16",
+      "author": "铺层判读员",
+      "title": "工艺决策树值得反复看",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0105",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-10-15",
+      "author": "轮毂里的扳手",
+      "title": "试看就能看出功底",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0106",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-15",
+      "author": "叶根螺栓",
+      "title": "答疑解决了老问题",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0107",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-15",
+      "author": "潮汐表读者",
+      "title": "整体不错",
+      "body": "作业许可那节很贴近现场，练习题再多一点会更好。",
+      "tags": [
+        "作业许可",
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0108",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-15",
+      "author": "海上窗口期",
+      "title": "答疑解决了老问题",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0109",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-10-14",
+      "author": "海上窗口期",
+      "title": "铺层判读讲透了",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "海上"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0110",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-14",
+      "author": "胶衣修补匠",
+      "title": "海上窗口期很实用",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0111",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-10-14",
+      "author": "铺层判读员",
+      "title": "答疑解决了老问题",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "影像判读",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0112",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-10-10",
+      "author": "叶片班组老周",
+      "title": "工艺决策树值得反复看",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0113",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-08",
+      "author": "运维值班小谢",
+      "title": "分级边界讲得细",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "实操",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0114",
+      "stars": 3,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-10-08",
+      "author": "铺层判读员",
+      "title": "影像部分案例偏少",
+      "body": "基础结构讲得细，后半段节奏偏快，需要自己反复回看。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0115",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-07",
+      "author": "轮毂里的扳手",
+      "title": "试看就能看出功底",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "答疑",
+        "实操"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0116",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-07",
+      "author": "海风检修员",
+      "title": "分级边界讲得细",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0117",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-06",
+      "author": "复合材料小陈",
+      "title": "铺层判读讲透了",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "作业许可",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0118",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-05",
+      "author": "叶片班组老周",
+      "title": "案例贴近现场",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0119",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-05",
+      "author": "班组学习委员",
+      "title": "试看就能看出功底",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0120",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-05",
+      "author": "铺层判读员",
+      "title": "海上窗口期很实用",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "实操",
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0121",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-10-04",
+      "author": "胶衣修补匠",
+      "title": "答疑解决了老问题",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0122",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-10-03",
+      "author": "高空作业票",
+      "title": "海上窗口期很实用",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "修补"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0123",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-10-02",
+      "author": "叶片医生学徒",
+      "title": "铺层判读讲透了",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "实操",
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0124",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-10-01",
+      "author": "巡检航线的阿岚",
+      "title": "大纲安排友好",
+      "body": "修补工艺章节节奏紧凑，建议先看完模块二再来。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0125",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": true,
+      "date": "2026-09-29",
+      "author": "叶片医生学徒",
+      "title": "贴近现场",
+      "body": "作业许可那节很贴近现场，练习题再多一点会更好。",
+      "tags": [
+        "案例",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0126",
+      "stars": 3,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-09-28",
+      "author": "轮毂里的扳手",
+      "title": "影像部分案例偏少",
+      "body": "影像采集部分内容好，但案例视频偏少，靠讲义补。",
+      "tags": [
+        "作业许可",
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0127",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-27",
+      "author": "胶衣修补匠",
+      "title": "铺层判读讲透了",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0128",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-09-27",
+      "author": "塔筒下的笔记",
+      "title": "分级边界讲得细",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "修补",
+        "海上"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0129",
+      "stars": 2,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-26",
+      "author": "复合材料小陈",
+      "title": "演示偏理论",
+      "body": "课程更新前的章节顺序有点乱，找讲义花了些时间。",
+      "tags": [
+        "修补"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0130",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-26",
+      "author": "海风检修员",
+      "title": "节奏紧凑但值得",
+      "body": "内容扎实，案例多；如果能多给几套海上修补的完整影像就更好了。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0131",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": true,
+      "date": "2026-09-24",
+      "author": "海上窗口期",
+      "title": "海上窗口期很实用",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0132",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-09-24",
+      "author": "云端巡检员",
+      "title": "铺层判读讲透了",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0133",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-23",
+      "author": "潮汐表读者",
+      "title": "判读清楚，回看能补",
+      "body": "大纲清楚，38 节的安排对上班族友好，回看体验不错。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0134",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-09-22",
+      "author": "叶片医生学徒",
+      "title": "答疑解决了老问题",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "修补",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0135",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-21",
+      "author": "海风检修员",
+      "title": "案例贴近现场",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0136",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-09-21",
+      "author": "塔筒下的笔记",
+      "title": "贴近现场",
+      "body": "判读部分讲得清楚，答疑稍微滞后，回看能补上。",
+      "tags": [
+        "实操",
+        "答疑"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0137",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-09-20",
+      "author": "海风检修员",
+      "title": "海上窗口期很实用",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0138",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-09-20",
+      "author": "叶片班组老周",
+      "title": "案例贴近现场",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "案例",
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0139",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-09-19",
+      "author": "塔筒下的笔记",
+      "title": "整体不错",
+      "body": "作业许可那节很贴近现场，练习题再多一点会更好。",
+      "tags": [
+        "案例",
+        "作业许可"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0140",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-09-19",
+      "author": "巡检航线的阿岚",
+      "title": "海上窗口期很实用",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "答疑",
+        "海上"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0141",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": true,
+      "date": "2026-09-19",
+      "author": "胶衣修补匠",
+      "title": "海上窗口期很实用",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0142",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-09-17",
+      "author": "高空作业票",
+      "title": "分级边界讲得细",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0143",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-09-16",
+      "author": "潮汐表读者",
+      "title": "案例贴近现场",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0144",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-09-16",
+      "author": "海风检修员",
+      "title": "试看就能看出功底",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0145",
+      "stars": 3,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-09-16",
+      "author": "轮毂里的扳手",
+      "title": "内容扎实但节奏偏快",
+      "body": "影像采集部分内容好，但案例视频偏少，靠讲义补。",
+      "tags": [
+        "大纲",
+        "答疑"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0146",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-15",
+      "author": "云端巡检员",
+      "title": "答疑解决了老问题",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0147",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-09-14",
+      "author": "运维值班小谢",
+      "title": "贴近现场",
+      "body": "大纲清楚，38 节的安排对上班族友好，回看体验不错。",
+      "tags": [
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0148",
+      "stars": 3,
+      "source": "公开课学员",
+      "hasVideo": true,
+      "date": "2026-09-12",
+      "author": "轮毂里的扳手",
+      "title": "内容扎实但节奏偏快",
+      "body": "修补材料配比讲得可以，期待补充不同气温下的固化窗口。",
+      "tags": [
+        "实操"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0149",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-11",
+      "author": "高空作业票",
+      "title": "节奏紧凑但值得",
+      "body": "大纲清楚，38 节的安排对上班族友好，回看体验不错。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0150",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-10",
+      "author": "叶片医生学徒",
+      "title": "案例贴近现场",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "影像判读",
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0151",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": true,
+      "date": "2026-09-10",
+      "author": "巡检航线的阿岚",
+      "title": "内容扎实，案例多",
+      "body": "判读部分讲得清楚，答疑稍微滞后，回看能补上。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0152",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-09",
+      "author": "海上窗口期",
+      "title": "试看就能看出功底",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0153",
+      "stars": 1,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-09-09",
+      "author": "潮汐表读者",
+      "title": "开课前的信息不全",
+      "body": "开课前的页面信息不全，后来补上了大纲；先给低分，观望后续更新。",
+      "tags": [
+        "案例",
+        "答疑"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0154",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-09-08",
+      "author": "高空作业票",
+      "title": "分级边界讲得细",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "影像判读",
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0155",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-09-07",
+      "author": "云端巡检员",
+      "title": "铺层判读讲透了",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "影像判读",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0156",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-07",
+      "author": "轮毂里的扳手",
+      "title": "海上窗口期很实用",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0157",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-09-05",
+      "author": "塔筒下的笔记",
+      "title": "分级边界讲得细",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "修补",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0158",
+      "stars": 2,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-04",
+      "author": "海风检修员",
+      "title": "演示偏理论",
+      "body": "课程更新前的章节顺序有点乱，找讲义花了些时间。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0159",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": true,
+      "date": "2026-09-04",
+      "author": "叶片医生学徒",
+      "title": "判读清楚，回看能补",
+      "body": "内容扎实，案例多；如果能多给几套海上修补的完整影像就更好了。",
+      "tags": [
+        "作业许可",
+        "案例"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0160",
+      "stars": 3,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-09-03",
+      "author": "运维值班小谢",
+      "title": "影像部分案例偏少",
+      "body": "基础结构讲得细，后半段节奏偏快，需要自己反复回看。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0161",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-09-03",
+      "author": "海风检修员",
+      "title": "大纲安排友好",
+      "body": "判读部分讲得清楚，答疑稍微滞后，回看能补上。",
+      "tags": [
+        "影像判读",
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0162",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-09-03",
+      "author": "叶片班组老周",
+      "title": "工艺决策树值得反复看",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "影像判读",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0163",
+      "stars": 2,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-02",
+      "author": "叶片班组老周",
+      "title": "演示偏理论",
+      "body": "修补工艺演示偏理论，希望增加现场打磨坡口的近景镜头。",
+      "tags": [
+        "海上",
+        "作业许可"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0164",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-09-01",
+      "author": "轮毂里的扳手",
+      "title": "工艺决策树值得反复看",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0165",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": true,
+      "date": "2026-09-01",
+      "author": "轮毂里的扳手",
+      "title": "铺层判读讲透了",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0166",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-31",
+      "author": "巡检航线的阿岚",
+      "title": "判读清楚，回看能补",
+      "body": "内容扎实，案例多；如果能多给几套海上修补的完整影像就更好了。",
+      "tags": [
+        "作业许可",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0167",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-31",
+      "author": "复合材料小陈",
+      "title": "内容扎实，案例多",
+      "body": "判读部分讲得清楚，答疑稍微滞后，回看能补上。",
+      "tags": [
+        "实操",
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0168",
+      "stars": 3,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-31",
+      "author": "叶根螺栓",
+      "title": "期待更多固化窗口数据",
+      "body": "基础结构讲得细，后半段节奏偏快，需要自己反复回看。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0169",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-08-30",
+      "author": "叶片班组老周",
+      "title": "答疑解决了老问题",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "答疑"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0170",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-29",
+      "author": "铺层判读员",
+      "title": "整体不错",
+      "body": "大纲清楚，38 节的安排对上班族友好，回看体验不错。",
+      "tags": [
+        "修补",
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0171",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-29",
+      "author": "云端巡检员",
+      "title": "铺层判读讲透了",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0172",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-29",
+      "author": "运维值班小谢",
+      "title": "分级边界讲得细",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "作业许可",
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0173",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-28",
+      "author": "海上窗口期",
+      "title": "贴近现场",
+      "body": "作业许可那节很贴近现场，练习题再多一点会更好。",
+      "tags": [
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0174",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-28",
+      "author": "班组学习委员",
+      "title": "分级边界讲得细",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0175",
+      "stars": 2,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-28",
+      "author": "叶根螺栓",
+      "title": "章节顺序有点乱",
+      "body": "修补工艺演示偏理论，希望增加现场打磨坡口的近景镜头。",
+      "tags": [
+        "案例"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0176",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-28",
+      "author": "运维值班小谢",
+      "title": "工艺决策树值得反复看",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "答疑",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0177",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-27",
+      "author": "班组学习委员",
+      "title": "大纲安排友好",
+      "body": "作业许可那节很贴近现场，练习题再多一点会更好。",
+      "tags": [
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0178",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-27",
+      "author": "云端巡检员",
+      "title": "判读清楚，回看能补",
+      "body": "判读部分讲得清楚，答疑稍微滞后，回看能补上。",
+      "tags": [
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0179",
+      "stars": 1,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-26",
+      "author": "巡检航线的阿岚",
+      "title": "开课前的信息不全",
+      "body": "开课前的页面信息不全，后来补上了大纲；先给低分，观望后续更新。",
+      "tags": [
+        "修补"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0180",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-26",
+      "author": "铺层判读员",
+      "title": "内容扎实，案例多",
+      "body": "内容扎实，案例多；如果能多给几套海上修补的完整影像就更好了。",
+      "tags": [
+        "影像判读",
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0181",
+      "stars": 3,
+      "source": "企业内训",
+      "hasVideo": true,
+      "date": "2026-08-25",
+      "author": "轮毂里的扳手",
+      "title": "期待更多固化窗口数据",
+      "body": "基础结构讲得细，后半段节奏偏快，需要自己反复回看。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0182",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-24",
+      "author": "巡检航线的阿岚",
+      "title": "节奏紧凑但值得",
+      "body": "内容扎实，案例多；如果能多给几套海上修补的完整影像就更好了。",
+      "tags": [
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0183",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-23",
+      "author": "叶根螺栓",
+      "title": "贴近现场",
+      "body": "大纲清楚，38 节的安排对上班族友好，回看体验不错。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0184",
+      "stars": 2,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-23",
+      "author": "轮毂里的扳手",
+      "title": "演示偏理论",
+      "body": "修补工艺演示偏理论，希望增加现场打磨坡口的近景镜头。",
+      "tags": [
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0185",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-22",
+      "author": "叶片班组老周",
+      "title": "工艺决策树值得反复看",
+      "body": "案例来自陆上和海上两类机组，复盘的时候能对照自己的巡检记录看。",
+      "tags": [
+        "案例"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0186",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-21",
+      "author": "胶衣修补匠",
+      "title": "节奏紧凑但值得",
+      "body": "修补工艺章节节奏紧凑，建议先看完模块二再来。",
+      "tags": [
+        "案例",
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0187",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-21",
+      "author": "海风检修员",
+      "title": "案例贴近现场",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "大纲",
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0188",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-20",
+      "author": "叶片医生学徒",
+      "title": "答疑解决了老问题",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "实操",
+        "答疑"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0189",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-20",
+      "author": "海风检修员",
+      "title": "节奏紧凑但值得",
+      "body": "修补工艺章节节奏紧凑，建议先看完模块二再来。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0190",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-19",
+      "author": "海上窗口期",
+      "title": "铺层判读讲透了",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0191",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-19",
+      "author": "巡检航线的阿岚",
+      "title": "判读清楚，回看能补",
+      "body": "内容扎实，案例多；如果能多给几套海上修补的完整影像就更好了。",
+      "tags": [
+        "实操",
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0192",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-18",
+      "author": "胶衣修补匠",
+      "title": "工艺决策树值得反复看",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0193",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-17",
+      "author": "叶片医生学徒",
+      "title": "节奏紧凑但值得",
+      "body": "判读部分讲得清楚，答疑稍微滞后，回看能补上。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0194",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-17",
+      "author": "巡检航线的阿岚",
+      "title": "工艺决策树值得反复看",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0195",
+      "stars": 3,
+      "source": "官网学员",
+      "hasVideo": true,
+      "date": "2026-08-16",
+      "author": "高空作业票",
+      "title": "内容扎实但节奏偏快",
+      "body": "影像采集部分内容好，但案例视频偏少，靠讲义补。",
+      "tags": [
+        "大纲",
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0196",
+      "stars": 3,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-16",
+      "author": "巡检航线的阿岚",
+      "title": "影像部分案例偏少",
+      "body": "基础结构讲得细，后半段节奏偏快，需要自己反复回看。",
+      "tags": [
+        "作业许可",
+        "答疑"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0197",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-15",
+      "author": "塔筒下的笔记",
+      "title": "答疑解决了老问题",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "海上",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0198",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-15",
+      "author": "潮汐表读者",
+      "title": "答疑解决了老问题",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0199",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-14",
+      "author": "胶衣修补匠",
+      "title": "工艺决策树值得反复看",
+      "body": "讲师把 Ⅰ 到 Ⅳ 级缺陷的灰色地带拆得很细，课上给的判读顺序能直接用。",
+      "tags": [
+        "实操",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0200",
+      "stars": 2,
+      "source": "公开课学员",
+      "hasVideo": true,
+      "date": "2026-08-14",
+      "author": "叶片班组老周",
+      "title": "演示偏理论",
+      "body": "课程更新前的章节顺序有点乱，找讲义花了些时间。",
+      "tags": [
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0201",
+      "stars": 3,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-13",
+      "author": "胶衣修补匠",
+      "title": "期待更多固化窗口数据",
+      "body": "修补材料配比讲得可以，期待补充不同气温下的固化窗口。",
+      "tags": [
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0202",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-11",
+      "author": "复合材料小陈",
+      "title": "试看就能看出功底",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "影像判读",
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0203",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-11",
+      "author": "云端巡检员",
+      "title": "分级边界讲得细",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "修补",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0204",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-11",
+      "author": "运维值班小谢",
+      "title": "海上窗口期很实用",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "答疑",
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0205",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-11",
+      "author": "海风检修员",
+      "title": "分级边界讲得细",
+      "body": "答疑环节把我卡了很久的叶根裂纹分级讲明白了，助教还补了复核清单。",
+      "tags": [
+        "修补",
+        "海上"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0206",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-11",
+      "author": "云端巡检员",
+      "title": "案例贴近现场",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "案例",
+        "海上"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0207",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": true,
+      "date": "2026-08-11",
+      "author": "潮汐表读者",
+      "title": "内容扎实，案例多",
+      "body": "内容扎实，案例多；如果能多给几套海上修补的完整影像就更好了。",
+      "tags": [
+        "影像判读"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0208",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-09",
+      "author": "班组学习委员",
+      "title": "案例贴近现场",
+      "body": "试看片段里就能看出拍摄规范讲得扎实，正式课里的影像归档模板更省事。",
+      "tags": [
+        "修补",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0209",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-09",
+      "author": "叶片医生学徒",
+      "title": "海上窗口期很实用",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "海上",
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0210",
+      "stars": 5,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-07",
+      "author": "塔筒下的笔记",
+      "title": "试看就能看出功底",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "大纲",
+        "修补"
+      ],
+      "verified": false
+    },
+    {
+      "id": "RV-0211",
+      "stars": 5,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-06",
+      "author": "胶衣修补匠",
+      "title": "铺层判读讲透了",
+      "body": "铺层判读那一节把受力路径讲透了，回到现场再拍叶片照片，判断比之前稳得多。",
+      "tags": [
+        "作业许可"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0212",
+      "stars": 3,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-05",
+      "author": "巡检航线的阿岚",
+      "title": "期待更多固化窗口数据",
+      "body": "修补材料配比讲得可以，期待补充不同气温下的固化窗口。",
+      "tags": [
+        "海上",
+        "实操"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0213",
+      "stars": 4,
+      "source": "公开课学员",
+      "hasVideo": false,
+      "date": "2026-08-04",
+      "author": "胶衣修补匠",
+      "title": "大纲安排友好",
+      "body": "内容扎实，案例多；如果能多给几套海上修补的完整影像就更好了。",
+      "tags": [
+        "实操",
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0214",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-04",
+      "author": "海上窗口期",
+      "title": "铺层判读讲透了",
+      "body": "海上窗口期和作业许可两节很实用，班组长听完直接改了班前会清单。",
+      "tags": [
+        "案例",
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0215",
+      "stars": 5,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-04",
+      "author": "高空作业票",
+      "title": "案例贴近现场",
+      "body": "修补工艺决策树帮我少走弯路，手糊和注胶的边界终于分清了。",
+      "tags": [
+        "修补"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0216",
+      "stars": 4,
+      "source": "企业内训",
+      "hasVideo": false,
+      "date": "2026-08-03",
+      "author": "轮毂里的扳手",
+      "title": "内容扎实，案例多",
+      "body": "作业许可那节很贴近现场，练习题再多一点会更好。",
+      "tags": [
+        "大纲"
+      ],
+      "verified": true
+    },
+    {
+      "id": "RV-0217",
+      "stars": 4,
+      "source": "官网学员",
+      "hasVideo": false,
+      "date": "2026-08-03",
+      "author": "塔筒下的笔记",
+      "title": "内容扎实，案例多",
+      "body": "修补工艺章节节奏紧凑，建议先看完模块二再来。",
+      "tags": [
+        "海上",
+        "案例"
+      ],
+      "verified": true
+    }
+  ]
+}
