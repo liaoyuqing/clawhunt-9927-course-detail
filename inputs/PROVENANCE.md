@@ -30,8 +30,8 @@
 | brief/traceability.md | Emberline（ClawHunt 9927 题目作者，AI 辅助创作） | 2026-12-28 | CC-BY-4.0 | 自编自写（本题委托创作） | b0985ed3d56ae5f0afce7aa722cc28c24f2f8a0b8ad48ec88a4aa6e264127dd0 |
 | docs/checks/browser-audit.log | Emberline（ClawHunt 9927 题目作者，AI 辅助创作） | 2026-12-28 | CC-BY-4.0 | 由校验脚本实际运行产生的日志 | 365d4eac0a471f8a621f3694d28d3ee81ff79bf70313333264652bf06ab8f546 |
 | docs/checks/install.log | Emberline（ClawHunt 9927 题目作者，AI 辅助创作） | 2026-12-28 | CC-BY-4.0 | 由校验脚本实际运行产生的日志 | 6ac2fe92ba2d694cbff2e8f977ab0ff3620e41165282d72ecef1115da9cdf0d4 |
-| docs/checks/media.log | Emberline（ClawHunt 9927 题目作者，AI 辅助创作） | 2026-12-28 | CC-BY-4.0 | 由校验脚本实际运行产生的日志 | b88c52f8ba9b06964bb69fa6cf81055e442fde34e61b99d57dc955e1fcb8dd21 |
-| docs/checks/scripts.log | Emberline（ClawHunt 9927 题目作者，AI 辅助创作） | 2026-12-28 | CC-BY-4.0 | 由校验脚本实际运行产生的日志 | 6db05e68dc11f674409bae658a9e50f3d72ed1c00de6dc9a39c53e38ff3c1805 |
+| docs/checks/media.log | Emberline（ClawHunt 9927 题目作者，AI 辅助创作） | 2026-12-28 | CC-BY-4.0 | 由校验脚本实际运行产生的日志 | d65d42cbafc5b111a02bbadd5942e055fd3e3e23fc708fc1827a39f1999d42b9 |
+| docs/checks/scripts.log | Emberline（ClawHunt 9927 题目作者，AI 辅助创作） | 2026-12-28 | CC-BY-4.0 | 由校验脚本实际运行产生的日志 | 9877a1a6aa37c0a1d52b5554d86bdd23d98973576175596e34b5f25b4e0d66b1 |
 | docs/checks/verify.log | Emberline（ClawHunt 9927 题目作者，AI 辅助创作） | 2026-12-28 | CC-BY-4.0 | 由校验脚本实际运行产生的日志 | bebda2eb74a2faa1f37d4c2b079cfb576921e1315a3d75d598f3f38b5abc8491 |
 | docs/rubric-selfcheck.md | Emberline（ClawHunt 9927 题目作者，AI 辅助创作） | 2026-12-28 | CC-BY-4.0 | 自编自写（本题委托创作） | 991b5c5daad1af3132ee2d996729d1a86550d626df9b14bf8823fde3af9b4c21 |
 | docs/screenshots/enterprise-1440.png | Emberline（ClawHunt 9927 题目作者，AI 辅助创作） | 2026-12-28 | CC-BY-4.0 | 由 reference/scripts/check-browser-audit.mjs 对参考成品截图 | 43f44c1bb7b6df8375906b41c78d8eae6ac65fff58e57de51a333b4f73266f4b |

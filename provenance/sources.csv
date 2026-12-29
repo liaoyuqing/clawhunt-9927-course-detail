@@ -13,8 +13,8 @@ brief/changes.md,5d0b4f45222b6c07fe91c66814f5500211d4cff0947e81437963f9fa024a98c
 brief/traceability.md,b0985ed3d56ae5f0afce7aa722cc28c24f2f8a0b8ad48ec88a4aa6e264127dd0,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,自编自写（本题委托创作）
 docs/checks/browser-audit.log,365d4eac0a471f8a621f3694d28d3ee81ff79bf70313333264652bf06ab8f546,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,由校验脚本实际运行产生的日志
 docs/checks/install.log,6ac2fe92ba2d694cbff2e8f977ab0ff3620e41165282d72ecef1115da9cdf0d4,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,由校验脚本实际运行产生的日志
-docs/checks/media.log,b88c52f8ba9b06964bb69fa6cf81055e442fde34e61b99d57dc955e1fcb8dd21,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,由校验脚本实际运行产生的日志
-docs/checks/scripts.log,6db05e68dc11f674409bae658a9e50f3d72ed1c00de6dc9a39c53e38ff3c1805,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,由校验脚本实际运行产生的日志
+docs/checks/media.log,d65d42cbafc5b111a02bbadd5942e055fd3e3e23fc708fc1827a39f1999d42b9,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,由校验脚本实际运行产生的日志
+docs/checks/scripts.log,9877a1a6aa37c0a1d52b5554d86bdd23d98973576175596e34b5f25b4e0d66b1,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,由校验脚本实际运行产生的日志
 docs/checks/verify.log,bebda2eb74a2faa1f37d4c2b079cfb576921e1315a3d75d598f3f38b5abc8491,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,由校验脚本实际运行产生的日志
 docs/rubric-selfcheck.md,991b5c5daad1af3132ee2d996729d1a86550d626df9b14bf8823fde3af9b4c21,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,自编自写（本题委托创作）
 docs/screenshots/enterprise-1440.png,43f44c1bb7b6df8375906b41c78d8eae6ac65fff58e57de51a333b4f73266f4b,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,由 reference/scripts/check-browser-audit.mjs 对参考成品截图
@@ -107,5 +107,5 @@ scripts/generate-preview-video.mjs,a5356d7fc0533332f63dbccc64185fe79ffc76f432c4d
 scripts/rubric-lint.mjs,3b6d6b146ed696abaddb962d29e042332435b5d26e363be5153f1e2eb6177228,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,MIT,自编自写（本题委托创作）
 series-dedup.md,7841b5f3b48021958bfd1140b0de69442994bbcd4df1d6928461d4a21fc60161,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,自编自写（本题委托创作）
 series-registry.json,2153e517485b8ded21c146c51ca8d949ecf21565b2333b7194485e4bf19874d4,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,自编自写（本题委托创作）
-provenance/PROVENANCE.md,37492a31d74e0fd8c7d136ad2d4664839669c0bf862ae47bc163141321f313ff,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,由 scripts/build-provenance.mjs 生成本文件
-inputs/PROVENANCE.md,37492a31d74e0fd8c7d136ad2d4664839669c0bf862ae47bc163141321f313ff,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,provenance/PROVENANCE.md 的同内容副本
+provenance/PROVENANCE.md,5a1aa468a7c3b3a692c6cc3955dca9b97630a7214c523dfb323a05938266c512,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,由 scripts/build-provenance.mjs 生成本文件
+inputs/PROVENANCE.md,5a1aa468a7c3b3a692c6cc3955dca9b97630a7214c523dfb323a05938266c512,Emberline（ClawHunt 9927 题目作者，AI 辅助创作）,2026-12-28,CC-BY-4.0,provenance/PROVENANCE.md 的同内容副本
